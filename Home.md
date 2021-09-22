@@ -1,5 +1,5 @@
 # Welcome to the Nathan's Journal wiki!
-## Python
+## [Python](https://github.com/CS2613-FA2021/journal-entries-nathanNH/wiki/Python)
 ## JavaScript
 ## Racket
 ## Matlab/Octave
